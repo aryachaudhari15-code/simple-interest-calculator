@@ -17,4 +17,7 @@ Simple Interest = (Principal × Rate × Time) / 100
 
 ## License
 
-Apache License 2.0
+Apache License 2.0 
+
+
+This project was created as part of a GitHub assignment.
